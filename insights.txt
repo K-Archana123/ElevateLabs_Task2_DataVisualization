@@ -1,0 +1,13 @@
+Business Insights
+
+1. Technology category generated the highest sales.
+
+2. Consumer segment contributed the maximum revenue.
+
+3. West region achieved the highest overall profit.
+
+4. Sales increased significantly during peak seasons.
+
+5. California recorded the highest sales among all states.
+
+6. Interactive filters allow analysis by Region and Category.
